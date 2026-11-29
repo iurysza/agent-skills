@@ -2,7 +2,9 @@
 
 ## Better UI
 
-`better-ui` is copied from [jakubkrehel/skills](https://github.com/jakubkrehel/skills/tree/ba35986bcf433fdca78ea571b0a3dc329cea89ba/skills/better-ui). Copyright (c) 2026 Jakub Krehel. MIT licensed.
+`better-ui` (`SKILL.md`, `surfaces.md`, `icons.md`, `reporting.md`) is synced from [jakubkrehel/skills](https://github.com/jakubkrehel/skills/tree/672ae44/skills/better-ui). Copyright (c) 2026 Jakub Krehel. MIT licensed.
+
+`better-ui/motion.md` distills UI craft and animation performance tables from [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/64eb3de) (`ui-cheatsheet.md`, `performance-cheatsheet.md`, and `emil-design-eng`). Copyright (c) 2026 Emil Kowalski. MIT licensed.
 
 ## Matt Pocock skills
 
