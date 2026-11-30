@@ -68,7 +68,8 @@ Each skill sets one `metadata.category`, such as `development`, `visual-media` o
 | Skill | Invocation | Description |
 | --- | --- | --- |
 | [`bro`](skills/bro/SKILL.md) | user-invoked | Restate a response plainly, turn a review into a casual reply, or proofread supplied text. |
-| [`readback`](skills/readback/SKILL.md) | model-invoked | Restate the user's intended outcome and constraints before work begins. |
+| [`go-deeper`](skills/go-deeper/SKILL.md) | user-invoked | Use only when the user asks to go deeper or accepts the offer after a readback: four questions, then a deeper rewritten prompt. |
+| [`readback`](skills/readback/SKILL.md) | model-invoked | Restate the user's intended outcome and constraints before work begins, then offer go-deeper. |
 | [`technical-writing`](skills/technical-writing/SKILL.md) | model-invoked | Apply layered standards to technical documentation and engineering prose. |
 | [`writing`](skills/writing/SKILL.md) | model-invoked | Plain English for all prose: no AI tells, GOV.UK style, four-part stakeholder updates. |
 
