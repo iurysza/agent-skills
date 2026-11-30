@@ -1,6 +1,6 @@
 ---
 name: readback
-description: Restate the user's intention to verify alignment. After the readback, offer go-deeper. Do not run go-deeper unless the user says yes.
+description: Restate the user's intention to verify alignment.
 metadata:
   category: writing-style
 ---
@@ -24,12 +24,8 @@ Use it to catch misunderstandings before they become wrong work.
 3. Keep important constraints and conditions.
 4. Name assumptions or unresolved ambiguity.
 5. Give the readback.
-6. Offer to go deeper. Do not do it yet. One short line is enough, such as asking whether they want a deeper version of this task. Point at the `go-deeper` skill. Load and run `go-deeper` only if the user says yes.
-7. Stop and wait for confirmation, correction, or a yes to go deeper.
-
-## Going deeper
-
-Do not go deeper by default. The offer after the readback is not permission to run `go-deeper`. If the user says yes, load `go-deeper` and follow it. If they confirm the readback without asking to go deeper, continue the original task.
+6. If `go-deeper` is available, end with one short line asking whether the user wants a deeper version of the task. Do not run it unasked.
+7. Stop and wait for confirmation, correction or a yes to go deeper. On confirmation, continue the original task. On a yes to going deeper, load and follow `go-deeper`.
 
 ## Domain Language + Plain-English Gloss
 
@@ -58,7 +54,6 @@ Do not introduce jargon just to sound technical. Use it when it gives the idea a
 - Preserve conditions closely enough that their meaning cannot be lost.
 - Use domain language when useful, followed by a plain-English gloss.
 - If the user corrects the readback, update it before proceeding.
-- Do not run `go-deeper` unless the user asked for it or said yes to the offer.
 
 ## Principle
 
