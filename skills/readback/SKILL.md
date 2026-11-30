@@ -24,7 +24,8 @@ Use it to catch misunderstandings before they become wrong work.
 3. Keep important constraints and conditions.
 4. Name assumptions or unresolved ambiguity.
 5. Give the readback.
-6. Stop and wait for confirmation or correction.
+6. If `go-deeper` is available, end with one short line asking whether the user wants a deeper version of the task. Do not run it unasked.
+7. Stop and wait for confirmation, correction or a yes to go deeper. On confirmation, continue the original task. On a yes to going deeper, load and follow `go-deeper`.
 
 ## Domain Language + Plain-English Gloss
 
