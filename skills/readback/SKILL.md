@@ -5,27 +5,18 @@ metadata:
   category: writing-style
 ---
 
-## Definition
+# Readback
 
-A readback repeats an instruction, request, or piece of information back to the user. It states what the agent believes the user asked or meant, so the user can confirm or correct the understanding before work continues.
-
-Use it to catch misunderstandings before they become wrong work.
-
-## Purpose
-
-- Confirm that the agent correctly received and understood the user's instruction or intent.
-- Allow the user to verify accuracy and correct any misunderstanding.
-- Prevent errors caused by acting on a mistaken interpretation.
+Do not do the task yet. Restate what you believe the user asked for, including key constraints, assumptions and unresolved ambiguity, then stop and wait for confirmation.
 
 ## Process
 
-1. Inspect the relevant context.
-2. Infer the user's intention or meaning.
-3. Keep important constraints and conditions.
-4. Name assumptions or unresolved ambiguity.
-5. Give the readback.
-6. If `go-deeper` is available, end with one short line asking whether the user wants a deeper version of the task. Do not run it unasked.
-7. Stop and wait for confirmation, correction or a yes to go deeper. On confirmation, continue the original task. On a yes to going deeper, load and follow `go-deeper`.
+1. Read only the light context needed to understand the request. Do not execute the task, edit files or run heavy commands yet.
+2. Infer the user's intended outcome and preserve important constraints and conditions.
+3. Name assumptions or unresolved ambiguity.
+4. Give the readback in plain language.
+5. Always end with one short line asking whether the user wants a deeper version of the task (via `go-deeper`). Do not run `go-deeper` unasked.
+6. Stop and wait for confirmation, correction or a yes to go deeper. On confirmation, continue the original task. On a yes to going deeper, read and follow `../go-deeper/SKILL.md`.
 
 ## Domain Language + Plain-English Gloss
 
