@@ -69,6 +69,7 @@ Each skill sets one `metadata.category`, such as `development`, `visual-media` o
 | Skill | Invocation | Description |
 | --- | --- | --- |
 | [`bro`](skills/bro/SKILL.md) | user-invoked | Restate a response plainly, turn a review into a casual reply, or proofread supplied text. |
+| [`declutter`](skills/declutter/SKILL.md) | model-invoked | Write self-contained messages, summaries, reports, and status updates for a low-context reader. |
 | [`go-deeper`](skills/go-deeper/SKILL.md) | user-invoked | Deepen a task without expanding scope through four diagnostic questions and a rewritten prompt. |
 | [`readback`](skills/readback/SKILL.md) | model-invoked | Restate the user's intended outcome and constraints before work begins, then offer `go-deeper`. |
 | [`technical-writing`](skills/technical-writing/SKILL.md) | model-invoked | Apply layered standards to technical documentation and engineering prose. |
