@@ -26,6 +26,7 @@ Write for an intelligent but low-context reader. The reviewer has not seen your 
   Good: The CronJob itself is already merged in [example-org/infra#1234](https://github.com/example-org/infra/pull/1234).
 
 - **Show proof, not claims.** Always explain how you verified correctness using real evidence a reviewer cares about: a bug reproduction before and after, a real command or build you ran, or a live check. Describe tests by the behavior they protect, never test counts or "all tests pass". Never claim a check you did not run; if something can only be verified after merge or deploy, say so plainly.
+- **Write for any point in time.** People read a PR long after it opens: during review, at merge, and months later in `git blame`. Describe what the change does and why, not where things stand right now. Leave out temporary state such as "CI is still running", "waiting on review", "rebased on latest main", "as of today", or "the other PR is not merged yet". When the change depends on other work, link it and say what it needs from it. Put status updates in a PR comment, not in the description.
 - **Stay concise.** Write in first person for what you found, changed, and checked. No em dashes, emoji, repeating the PR title, or padding a small change.
 
 ## Structure
