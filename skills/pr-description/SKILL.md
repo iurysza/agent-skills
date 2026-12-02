@@ -1,6 +1,6 @@
 ---
 name: pr-description
-description: Creates concise, human-readable pull request descriptions. Use whenever opening a PR or drafting, rewriting, improving, or updating a PR description.
+description: Creates concise, human-readable pull request descriptions. Use whenever opening a PR or drafting, rewriting, improving, or updating a PR description, comment, or review.
 metadata:
   category: writing-style
 ---
@@ -19,6 +19,12 @@ Write for an intelligent but low-context reader. The reviewer has not seen your 
 - **Write in plain, full sentences.** Use ASD-STE100 Simplified Technical English: short sentences, one idea per sentence, active voice, and the same word for the same thing. Do not invent terms or abbreviations, and expand project shorthand once.
 - **Prefer flowing prose over bullet walls.** Use short paragraphs where ideas connect, and keep bullets for lists of separate items.
 - **Do not narrate the diff.** Leave out exact old/new IDs, full file paths, config keys, and literal flags that the diff already shows. Use backticks only for exact names the reviewer needs to recognize, never stacked into one dense sentence.
+- **Link GitHub objects.** In PR bodies, comments, and reviews, write pull requests, issues, commits, files, and code locations as Markdown links whenever you can build a URL. For code, use permalinks with line numbers. Do not write these as plain code spans. Use code spans only for identifiers that have no URL.
+
+  Bad: The CronJob itself is already merged in `sumup/deploy-infra#543837`.
+
+  Good: The CronJob itself is already merged in [sumup/deploy-infra#543837](https://github.com/sumup/deploy-infra/pull/543837).
+
 - **Show proof, not claims.** Always explain how you verified correctness using real evidence a reviewer cares about: a bug reproduction before and after, a real command or build you ran, or a live check. Describe tests by the behavior they protect, never test counts or "all tests pass". Never claim a check you did not run; if something can only be verified after merge or deploy, say so plainly.
 - **Stay concise.** Write in first person for what you found, changed, and checked. No em dashes, emoji, repeating the PR title, or padding a small change.
 
