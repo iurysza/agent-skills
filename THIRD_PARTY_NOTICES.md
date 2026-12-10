@@ -50,3 +50,7 @@ Contains public sector information licensed under the Open Government Licence v3
 ## Anthropic skills
 
 `frontend-design` is copied from [anthropics/skills](https://github.com/anthropics/skills/tree/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/frontend-design). Copyright Anthropic. Apache 2.0 licensed; see `skills/frontend-design/LICENSE.txt`.
+
+## Implicit state machines
+
+`implicit-state-machines` follows the method Tobi Lütke described on the David Senra podcast (22 Nov 2026). Its appendix includes, verbatim, the standalone prompt Roger Morris wrote up from that method in [his post on X](https://x.com/realrogermorris/status/2127197281669599704).
