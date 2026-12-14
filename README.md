@@ -61,6 +61,7 @@ Each skill sets one `metadata.category`, such as `development`, `visual-media` o
 | --- | --- | --- |
 | [`article-explainer`](skills/article-explainer/SKILL.md) | model-invoked | Turn an article or paper into one self-contained HTML explainer built around a scroll-built diagram. |
 | [`better-ui`](skills/better-ui/SKILL.md) | model-invoked | Polish interface surfaces, motion, icons, and micro-interactions. |
+| [`collaborative-design-studio`](skills/collaborative-design-studio/SKILL.md) | model-invoked | Build a self-contained HTML studio of 3 to 6 finished design options in real context so the user can pick one fast. |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | model-invoked | Give new or reworked UI a deliberate visual direction instead of a templated look. |
 | [`interactive-explainer`](skills/interactive-explainer/SKILL.md) | model-invoked | Build a playable HTML explainer for a tool or system, with a live model and a try-it lab. |
 
