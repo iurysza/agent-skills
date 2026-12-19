@@ -6,6 +6,8 @@ description: >-
   behavior, map how machines interact, then model the riskiest in TLA+ and
   recommend where explicit machines or formal verification pay off most. Report
   only; do not change product code unless asked.
+metadata:
+  category: development
 ---
 # Implicit state machines
 

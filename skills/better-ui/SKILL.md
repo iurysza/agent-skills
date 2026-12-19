@@ -1,6 +1,8 @@
 ---
 name: better-ui
 description: Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.
+metadata:
+  category: visual-media
 ---
 
 # UI polish
