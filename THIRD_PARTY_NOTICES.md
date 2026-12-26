@@ -8,7 +8,7 @@
 
 ## How to unslop your UI
 
-`ui-unslop` condenses the ten rules and before-and-after examples from "How to unslop your UI, part 1" by gokhan ([@gkurttech](https://x.com/gkurttech)), plus clarifications from his replies in the same thread: left borders are slop when overused on cards, plain copy avoids ad, assumed-context and joking tones, and a drag guard can keep text selectable on clickable rows. The checklist wording is original; no video frames or text are copied.
+`ui-unslop` condenses the ten rules and before-and-after examples from "How to unslop your UI, part 1" by gokhan ([@gkurttech](https://x.com/gkurttech)), plus clarifications from his replies in the same thread: left borders are slop when overused on cards, plain copy avoids ad, assumed-context and joking tones, and a drag guard can keep text selectable on clickable rows. The guidance is written in original wording. Its examples quote short UI labels and copy shown in the video, such as "Your files, finally free" and "Upload files". No video frames are included.
 
 gokhan says he gathered the tips with AI research and acknowledged in the thread that they overlap with earlier tips by [@gwevans6](https://x.com/gwevans6), whose skills are at <https://github.com/gwevans/skills>. No material from that repository is included.
 
