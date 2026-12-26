@@ -6,6 +6,14 @@
 
 `better-ui/motion.md` distills UI craft and animation performance tables from [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/64eb3de) (`ui-cheatsheet.md`, `performance-cheatsheet.md`, and `emil-design-eng`). Copyright (c) 2026 Emil Kowalski. MIT licensed.
 
+## How to unslop your UI
+
+`ui-unslop` condenses the ten rules and before-and-after examples from "How to unslop your UI, part 1" by gokhan ([@gkurttech](https://x.com/gkurttech)), plus clarifications from his replies in the same thread: left borders are slop when overused on cards, plain copy avoids ad, assumed-context and joking tones, and a drag guard can keep text selectable on clickable rows. The checklist wording is original; no video frames or text are copied.
+
+gokhan says he gathered the tips with AI research and acknowledged in the thread that they overlap with earlier tips by [@gwevans6](https://x.com/gwevans6), whose skills are at <https://github.com/gwevans/skills>. No material from that repository is included.
+
+- Source: <https://x.com/gkurttech/status/2136014514784989589>
+
 ## Matt Pocock skills
 
 `domain-modeling` is adapted from [mattpocock/skills](https://github.com/mattpocock/skills). Copyright 2026 Matt Pocock. MIT licensed.
