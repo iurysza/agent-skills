@@ -1,6 +1,7 @@
 ---
 name: design-decision-log
 description: Keeps a running list of the taste and design decisions the agent makes during implementation that the prompt did not specify, then outputs them with the alternatives considered so the user can override any of them. Use only when the user explicitly asks for a design decision log or invokes this skill.
+disable-model-invocation: true
 metadata:
   category: visual-media
 ---

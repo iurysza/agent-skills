@@ -20,7 +20,7 @@ This repo's skills live under `skills/`, not `.agents/skills/` or `.cursor/skill
 ## Rules
 
 - Keep skills under `skills/<name>/SKILL.md`. Match frontmatter `name` to the directory.
-- Use only Agent Skills specification fields.
+- Use only Agent Skills specification fields, plus the optional boolean `disable-model-invocation`. Set it to `true` for skills that only the user may invoke.
 - Use relative paths. Never commit personal state, secrets, caches, virtual environments, generated media, or `node_modules`.
 - Keep bundled scripts self-contained; real CLIs belong in their own repositories.
 - Preserve upstream attribution in `THIRD_PARTY_NOTICES.md` and the root `LICENSE`.
