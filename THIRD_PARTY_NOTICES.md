@@ -66,3 +66,7 @@ Contains public sector information licensed under the Open Government Licence v3
 ## Design decision log
 
 `design-decision-log` includes, verbatim, the prompt Thariq (@trq212) shared in [his post on X](https://x.com/trq212/status/2136923689232855137). Its table format and example rows come from [his example output](https://x.com/trq212/status/2136923893533376975) in the same thread.
+
+## Shift left
+
+`shift-left` adapts Addy Osmani's (@addyosmani) [post on X](https://x.com/addyosmani/status/2137071457217786299). It includes his prompt template and two short quotes verbatim, and retells his endpoint permission-check example. His post quotes [lauren's (@poteto) post](https://x.com/poteto/status/2134680206749352047), which the skill also quotes.

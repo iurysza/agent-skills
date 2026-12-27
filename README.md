@@ -50,6 +50,7 @@ Each skill sets one `metadata.category`, such as `development`, `visual-media` o
 | [`goal`](skills/goal/SKILL.md) | user-invoked | Execute an approved goal package. |
 | [`implicit-state-machines`](skills/implicit-state-machines/SKILL.md) | model-invoked | Find implicit, ad hoc, and explicit state machines, map how they interact, model the riskiest in TLA+, and recommend where explicit machines pay off. |
 | [`setup-goal`](skills/setup-goal/SKILL.md) | model-invoked | Extract intent and produce an approved execution package. |
+| [`shift-left`](skills/shift-left/SKILL.md) | user-invoked | Fix an error you caught, then add the earliest check that would have caught it and prove the check fails without the fix. |
 | [`skill-cleaner`](skills/skill-cleaner/SKILL.md) | model-invoked | Audit skill roots, duplicates, usage, and prompt cost. |
 | [`tech-spec`](skills/tech-spec/SKILL.md) | user-invoked | Produce a typed call-stack architecture handoff. |
 | [`tool-install`](skills/tool-install/SKILL.md) | model-invoked | Safely install or update tools. |
