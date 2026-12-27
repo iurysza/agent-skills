@@ -54,3 +54,7 @@ Contains public sector information licensed under the Open Government Licence v3
 ## Implicit state machines
 
 `implicit-state-machines` follows the method Tobi Lütke described on the David Senra podcast (22 Nov 2026). Its appendix includes, verbatim, the standalone prompt Roger Morris wrote up from that method in [his post on X](https://x.com/realrogermorris/status/2127197281669599704).
+
+## Design decision log
+
+`design-decision-log` includes, verbatim, the prompt Thariq (@trq212) shared in [his post on X](https://x.com/trq212/status/2136923689232855137). Its table format and example rows come from [his example output](https://x.com/trq212/status/2136923893533376975) in the same thread.
