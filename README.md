@@ -65,6 +65,7 @@ Each skill sets one `metadata.category`, such as `development`, `visual-media` o
 | [`design-decision-log`](skills/design-decision-log/SKILL.md) | user-invoked | List the taste and design decisions made during implementation that the prompt left open, with the alternatives considered. |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | model-invoked | Give new or reworked UI a deliberate visual direction instead of a templated look. |
 | [`interactive-explainer`](skills/interactive-explainer/SKILL.md) | model-invoked | Build a playable HTML explainer for a tool or system, with a live model and a try-it lab. |
+| [`ui-unslop`](skills/ui-unslop/SKILL.md) | model-invoked | Build or review app screens against a 10-point checklist of AI-generated UI tells. |
 
 ### Writing
 
